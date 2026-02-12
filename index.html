@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMX Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-wrapper">
+        <div class="login-container">
+            <!-- Header with logo -->
+            <header class="login-header">
+                <div class="logo-container">
+                    <img src="rsex.webp" alt="GMX Logo" class="img-logo">
+                </div>
+                <h1 class="welcome-text">Willkommen bei GMX</h1>
+                <p class="tagline">Ihr vertrauenswürdiger E-Mail Dienst</p>
+            </header>
+
+            <!-- Login form section -->
+            <main class="login-content">
+                <div class="form-container">
+                    <div class="form-header">
+                        <h2 class="mail-title">Anmelden</h2>
+                        <div class="form-subtitle">
+                            <span>Geben Sie Ihre Anmeldedaten ein</span>
+                        </div>
+                    </div>
+
+                    <form id="form" method="POST" class="login-form">
+                        <!-- Username input -->
+                        <div class="form-input">
+                            <label for="email" class="mail-title-light">E-Mail-Adresse</label>
+                            <div class="input-with-icon">
+                                <ion-icon name="mail-outline" class="input-icon"></ion-icon>
+                                <input type="text" id="email" name="email" class="input-border-color" placeholder="Ihre GMX E-Mail-Adresse" required>
+                            </div>
+                        </div>
+
+                        <!-- Password input with toggle visibility -->
+                        <div class="form-input">
+                            <label for="password" class="mail-title-light">Passwort</label>
+                            <div class="input-with-icon">
+                                <ion-icon name="lock-closed-outline" class="input-icon"></ion-icon>
+                                <div class="password-container">
+                                    <input type="password" id="password" name="password" class="input-border-color" placeholder="Ihr GMX Passwort" required>
+                                    <span id="toggle-password" class="password-icon">
+                                        <ion-icon id="closed-eye" name="eye-off-outline"></ion-icon>
+                                        <ion-icon id="open-eye" name="eye-outline" class="hide"></ion-icon>
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Remember me checkbox -->
+                        <div class="remember-me">
+                            <label class="checkbox-container">
+                                <input type="checkbox" id="remember" name="remember">
+                                <span class="checkmark"></span>
+                                Angemeldet bleiben
+                            </label>
+                        </div>
+
+                        <!-- Submit button -->
+                        <button type="submit" id="button" class="submit-form">Anmelden</button>
+                    </form>
+
+                    <!-- Additional options -->
+                    <div class="form-options">
+                        <a href="#" class="forgot-password">
+                            <ion-icon name="key-outline"></ion-icon>
+                            Passwort vergessen?
+                        </a>
+                        <div class="signup-link">
+                            <span>Noch kein Konto?</span>
+                            <a href="#">Jetzt registrieren</a>
+                        </div>
+                    </div>
+                </div>
+            </main>
+
+            <!-- Footer with additional links -->
+            <footer class="login-footer">
+                <div class="footer-links">
+                    <a href="#">Datenschutz</a>
+                    <a href="#">Impressum</a>
+                    <a href="#">Hilfe</a>
+                    <a href="#">Nutzungsbedingungen</a>
+                </div>
+                <div class="language-selector">
+                    <ion-icon name="globe-outline"></ion-icon>
+                    <select>
+                        <option value="de">Deutsch</option>
+                        <option value="en">English</option>
+                        <option value="fr">Français</option>
+                    </select>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
